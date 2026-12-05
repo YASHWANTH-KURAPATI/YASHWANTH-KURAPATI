@@ -99,7 +99,7 @@ These are planned portfolio projects, not claims of completed work.
 
 ---
 
-## GitHub Analytics
+## GitHub Analytics  
 
 <div align="center">
   <a href="https://github.com/YASHWANTH-KURAPATI">
